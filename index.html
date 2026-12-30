@@ -84,6 +84,21 @@ const titleId=i=>i<16?30+i*2:i>=22?104+(i-22)*2:i<20?65+(i-16)*3:77+(i-20)*2
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
 // Fields: format, topics, publisher, description, URL, indexed views, publication date, language
 const extra=[
+["y","hc","i24NEWS English","Congressional allegations about the CIA’s handling of Havana syndrome reports","https://www.youtube.com/watch?v=tfNZX-C0ASc",null,"2026-12-27","en"],
+["o","hc","House Permanent Select Committee on Intelligence","Chairman Crawford’s statement on the recall of two intelligence assessments on AHI","https://intelligence.house.gov/2026/06/11/chairman-crawford-statement-on-director-gabbards-recall-of-the-flawed-intelligence-community-assessments-on-ahi/",null,"2026-06-11","en"],
+["a","hc","Axios","Seven findings from the House Republican report on Havana syndrome","https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-up-house-gop-report",null,"2026-12-08","en"],
+["a","h","দৈনিক ইত্তেফাক","বার্লিনের মার্কিন দূতাবাসে ‘হাভানা সিনড্রোম’ নিয়ে তদন্ত করছে পুলিশ","https://www.ittefaq.com.bd/282022/বার্লিনের-মার্কিন-দূতাবাসে-‘হাভানা-সিনড্রোম’-নিয়ে",null,"2021-10-10","bn"],
+["a","h","যমুনা টেলিভিশন","কলম্বিয়ায় মার্কিন দূতাবাসে হাভানা সিনড্রোমের হানা","https://www.jamuna.tv/news/273799",null,"2021-10-13","bn"],
+["a","h","RTP","Síndrome de Havana · relatos em Genebra e Paris e investigação dos EUA","https://www.rtp.pt/noticias/mundo/sindrome-de-havana-eua-querem-descobrir-como-apareceu-esta-doenca-e-quem-e-o-responsavel_n1376642",null,"","pt"],
+["y","h","America Noticias USA","Síndrome de La Habana · entrevista con Marc Polymeropoulos","https://www.youtube.com/watch?v=67U0SxSmCPw",null,"2023-04-02","und"],
+["a","m","The Canadian Press · Global News","History · Families recall the effects of experiments at Montreal’s Allan Memorial Institute","https://globalnews.ca/news/8672457/montreal-brainwashing-victims-families-lawsuit/",null,"2022-03-10","en"],
+["y","m","Global News Montréal","History · MK-ULTRA families respond to motions to dismiss the lawsuit","https://globalnews.ca/video/10761060/canadian-government-muhc-attempt-to-dismiss-mk-ultra-lawsuit/",null,"2024-09-17","en"],
+["y","m","CBC News · Front Burner","History · Canadian victims of CIA’s MK-ULTRA still fight for justice","https://www.youtube.com/watch?v=QI8NBfQCao4",null,"2023-10-06","en"],
+["a","v","WIRED","Army Yanks ‘Voice-To-Skull Devices’ Site","https://www.wired.com/2008/05/army-removes-pa/",null,"2008-05-09","en"],
+["y","v","Jimmy Akin · Mysterious World","Voice to Skull (V2K) · discussion of claims and competing explanations","https://www.youtube.com/watch?v=TLm2wOTEUkU",null,"2026-07-09","en"],
+["a","tem","naTemat","Relacje członków STOPZET o nękaniu elektronicznym i kontroli umysłu","https://natemat.pl/241017,czym-sa-elektroniczne-tortury-stwoarzyszenie-stopzet",null,"2018-06-24","pl"],
+["s","h","JAMA · Stone, Popkirov & Carson","Neurological Symptoms in US Government Personnel in Cuba · letter on differential diagnosis","https://jamanetwork.com/journals/jama/article-abstract/2697002",null,"2018-08-14","en"],
+["s","h","JAMA · Hampton, Swanson & Smith","Neurological Symptoms in US Government Personnel in Cuba—Reply","https://jamanetwork.com/journals/jama/article-abstract/2697006",null,"2018-08-14","en"],
 ["y","hc","The Economic Times","House Intelligence Committee’s second interim report","https://www.youtube.com/watch?v=cxasFX1BXjI",312,"2026-12-22","en"],
 ["y","h","Julian Dorey Clips","Joe Kent on the CIA’s handling of reports","https://www.youtube.com/watch?v=IRgkKahOPTI",13413,"2026-12-12","en"],
 ["y","h","International Spy Museum","SpyCast · Investigating the CIA response","https://www.youtube.com/watch?v=74nB6QfmujE",12775,"2026-04-16","en"],
@@ -532,6 +547,8 @@ const extra=[
 ]
 // Fields: jurisdiction, date, record type, topics, issuer, title, summary, URL, language
 const governments=[
+["CA","2019-06",2,"h","Senate of Canada · Foreign Affairs and International Trade","Safety and Security for Global Affairs Canada Employees and Canadians Abroad · Havana and dependents","","https://publications.gc.ca/collections/collection_2019/sen/yc23-0/YC23-0-421-27-eng.pdf#page=13","en"],
+["PL","2025-06-04",4,"em","Senat RP · P11-81/25","Petycja o zmianę Kodeksu karnego w sprawie fal elektromagnetycznych · komisja nie podjęła prac 15 stycznia 2026 r.","","https://www.senat.gov.pl/prace/petycje/wykaz-tematow-petycji/petycja,1108.html","pl"],
 ["US","2024-07-29",9,"h","US GAO · WatchBlog","Barriers to care and communication with patients","","https://www.gao.gov/blog/havana-syndrome-americans-affected-mysterious-symptoms-may-struggle-get-care","en"],
 ["US","2018-08-30",3,"h","US Department of State","Cuba Accountability Review Board findings and recommendations","","https://2017-2021.state.gov/cuba-accountability-review-board/","en"],
 ["US","2024-04-01",0,"h","US Department of State","Press briefing · questions on the 60 Minutes investigation","","https://2021-2025.state.gov/briefings/department-press-briefing-april-1-2024/","en"],
